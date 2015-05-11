@@ -1,8 +1,15 @@
-### Testing using VS
+### Testing
 
-* [VS Adapter for Google's Karma Test Runner] (https://visualstudiogallery.msdn.microsoft.com/bfe6feb7-7ec4-4e8e-9d90-cf6ea2cd2169)
+Here the basic steps, necessary to run Karma on your dev environment:
+
+1) You need have installed Nodejs and npm. https://nodejs.org/
+2) On the application root run > npm install (Here we will be  installing all dependences defined in the  package.json file)
+3) After that, you coud run your test, running on the window console > Karma start
+
+![](http://bit.ly/1EwFNTg)
 
 ### References
 
+* [VS Adapter for Google's Karma Test Runner] (https://visualstudiogallery.msdn.microsoft.com/bfe6feb7-7ec4-4e8e-9d90-cf6ea2cd2169)
 * [Karma] (http://karma-runner.github.io/0.12/index.html)
 * [Jasmine] (http://jasmine.github.io/2.0/introduction.html)
