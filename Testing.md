@@ -1,5 +1,3 @@
-### Testing
-
 Here the basic steps, necessary to run Karma on your dev environment:
 
 1) You need have installed Nodejs and npm. https://nodejs.org/ <br/>
