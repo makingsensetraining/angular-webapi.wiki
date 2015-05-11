@@ -4,5 +4,5 @@
 
 ### References
 
-* http://karma-runner.github.io/0.12/index.html
-* http://jasmine.github.io/2.0/introduction.html
+* [Karma] (http://karma-runner.github.io/0.12/index.html)
+* [Jasmine] (http://jasmine.github.io/2.0/introduction.html)
