@@ -4,9 +4,12 @@ Here the basic steps, necessary to run Karma on your dev environment:
 
 1) You need have installed Nodejs and npm. https://nodejs.org/ <br/>
 2) On the application root run > npm install (Here we will be  installing all dependences defined in the  package.json file)<br/>
-3) After that, you coud run your test, running on the window console > Karma start <br/>
+3) After that, you could run your tests, enter on the console window > Karma start <br/>
 
 ![](http://content.screencast.com/users/kilisoria/folders/MS%20-%20Training/media/2990438c-be69-4a55-b8d2-72f6a5ed8d24/karma01.png)
+
+4) Now, You could see your tests runing and the outpout result in the console window.<br/>
+![] (http://content.screencast.com/users/kilisoria/folders/MS%20-%20Training/media/7ae5590a-989e-4e55-99f0-af77fd7221cc/karma02.png)
 
 ### References
 
