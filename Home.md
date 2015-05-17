@@ -11,3 +11,6 @@
 * Using DataTables: http://bazalt-cms.com/ng-table/
 * Using ngDialog http://likeastore.github.io/ngDialog/
 * Unit testing with Jasmine y Karma framework.[Usage in VS](https://github.com/makingsensetraining/angular-webapi/wiki/Testing)
+* multiple select <br/>
+ http://isteven.github.io/angular-multi-select/#/main <br/>
+ http://dotansimha.github.io/angularjs-dropdown-multiselect/#/
